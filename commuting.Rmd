@@ -1,0 +1,36 @@
+---
+title: "commuting"
+author: "Trae Smith"
+date: "2026-12-16"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+library(tidyverse)      # Data manipulation
+library(readxl)         # Reading Excel files
+library(ggplot2)        # Visualization
+```
+
+Using the csv file created and exported by SQL, I will be able to visualize the top 10 commuters to Ottawa or Gatineau (excluding Ottawa and Gatineau themselves)
+
+```{r excel}
+top_ten<-read_csv("C:/Users/tdthe/Downloads/shares_202612152132.csv")
+```
+
+
+```{r pressure, echo=FALSE}
+ggplot(top_ten, aes(x = total, y = reorder(lives_in,total), fill=works_in)) +
+  geom_col() +
+   scale_x_continuous(labels = scales::comma,
+                     expand = expansion(mult = c(0, 0.1))) +
+  labs(
+    title = "Top Ten commuters to Ottawa or Gatineau (excluding Ottawa and Gatineau)",
+    x = "Amount of Commuters",
+    y = "Location"
+  ) + 
+  theme(plot.title = element_text(size = 10, hjust = 0.5))
+```
+
+
+
+Looking at the bar graph, it shows that Clarence-Rockland (3,820) and Russell (3,180) send the most workers to Ottawa. Val-des-Monts is third, sending 2,175 to Gatineau.

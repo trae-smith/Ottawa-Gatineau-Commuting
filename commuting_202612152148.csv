@@ -1,0 +1,518 @@
+lives_in,works_in,total,men_plus,women_plus
+Ottawa,Ottawa,219180,108995,110185
+Gatineau,Gatineau,55430,25460,29970
+Gatineau,Ottawa,20945,11715,9225
+Ottawa,Gatineau,4840,2535,2305
+Clarence-Rockland,Ottawa,3820,2115,1710
+Russell,Ottawa,3180,1785,1395
+Val-des-Monts,Gatineau,2175,1045,1130
+North Grenville,Ottawa,2005,1190,820
+Cantley,Gatineau,1750,800,950
+The Nation,Ottawa,1610,885,720
+Mississippi Mills,Ottawa,1600,900,705
+Carleton Place,Ottawa,1515,820,695
+L'Ange-Gardien,Gatineau,1460,730,730
+North Dundas,Ottawa,1440,810,630
+Beckwith,Ottawa,1225,705,520
+Arnprior,Ottawa,915,485,425
+Alfred and Plantagenet,Ottawa,870,475,395
+McNab/Braeside,Ottawa,775,505,275
+Ottawa,North Grenville,725,330,400
+Cantley,Ottawa,710,355,360
+La Pêche,Gatineau,695,335,360
+Chelsea,Ottawa,675,365,315
+Val-des-Monts,Ottawa,665,360,310
+Chelsea,Gatineau,655,335,315
+North Stormont,Ottawa,605,360,240
+Pontiac,Gatineau,580,275,305
+Ottawa,Clarence-Rockland,570,300,270
+Thurso,Gatineau,535,265,270
+Ottawa,Carleton Place,535,295,240
+Ottawa,Russell,530,295,235
+South Dundas,Ottawa,505,325,185
+Gatineau,Chelsea,495,225,270
+Casselman,Ottawa,465,225,235
+Ottawa,Arnprior,455,265,190
+Pontiac,Ottawa,445,250,190
+Drummond/North Elmsley,Ottawa,435,220,215
+Edwardsburgh/Cardinal,Ottawa,430,270,160
+La Pêche,Ottawa,405,230,175
+Ottawa,Mississippi Mills,385,180,210
+Ottawa,Toronto,380,205,175
+Smiths Falls,Ottawa,375,225,145
+Cornwall,Ottawa,345,265,75
+Gatineau,La Pêche,340,160,180
+Montague,Ottawa,340,210,125
+Montréal,Ottawa,335,190,150
+Lanark Highlands,Ottawa,335,195,140
+Ottawa,North Dundas,330,165,160
+Toronto,Ottawa,320,145,180
+Gatineau,Cantley,290,135,150
+Gatineau,Val-des-Monts,270,110,165
+Ottawa,Montréal,270,160,110
+Gatineau,L'Ange-Gardien,250,160,90
+South Stormont,Ottawa,240,120,115
+Gatineau,Montréal,235,120,115
+Ottawa,Smiths Falls,230,135,95
+L'Ange-Gardien,Ottawa,225,125,95
+Lochaber-Partie-Ouest,Gatineau,215,95,125
+North Glengarry,Ottawa,210,155,55
+Perth,Ottawa,205,125,75
+Merrickville-Wolford,Ottawa,200,100,100
+Notre-Dame-de-la-Salette,Gatineau,180,90,90
+Renfrew,Ottawa,180,120,55
+Saint-André-Avellin,Gatineau,180,95,85
+Ottawa,Kingston,175,110,65
+Horton,Ottawa,175,100,70
+Rideau Lakes,Ottawa,170,125,45
+Ottawa,Cornwall,165,100,70
+Brockville,Ottawa,160,90,75
+Montréal,Gatineau,160,70,95
+Champlain,Ottawa,155,85,70
+Ottawa,Brockville,145,90,55
+Ottawa,Mississauga,145,90,55
+Kingston,Ottawa,140,100,35
+Augusta,Ottawa,135,70,65
+Clarence-Rockland,Gatineau,135,85,55
+Greater Madawaska,Ottawa,130,85,45
+Elizabethtown-Kitley,Ottawa,125,65,60
+Papineauville,Gatineau,125,70,45
+Mulgrave-et-Derry,Gatineau,125,75,50
+Gatineau,Thurso,120,55,65
+Ottawa,The Nation / La Nation,115,85,30
+Ottawa,Perth,115,70,45
+Ripon,Gatineau,110,65,45
+Val-des-Bois,Gatineau,105,40,65
+South Glengarry,Ottawa,100,55,45
+Plaisance,Gatineau,100,45,55
+Tay Valley,Ottawa,95,40,55
+Hawkesbury,Ottawa,95,60,35
+Whitewater Region,Ottawa,95,45,45
+Gatineau,Shawville,90,25,70
+Ottawa,Beckwith,90,60,25
+Mayo,Gatineau,90,40,50
+Ottawa,Renfrew,85,30,55
+Brampton,Ottawa,85,40,50
+Ottawa,Petawawa,80,70,10
+Saint-Sixte,Gatineau,80,30,50
+Ottawa,Casselman,80,35,40
+Ottawa,Hawkesbury,75,50,30
+Ottawa,Edwardsburgh/Cardinal,75,70,0
+Notre-Dame-du-Laus,Gatineau,75,30,45
+Markham,Ottawa,75,40,30
+Bonnechere Valley,Ottawa,75,65,10
+Gracefield,Gatineau,75,20,55
+Ottawa,South Dundas,70,45,20
+Mississauga,Ottawa,70,30,40
+Gatineau,Québec,70,35,35
+Oshawa,Ottawa,65,25,35
+Ottawa,Halifax,65,40,20
+Gatineau,Papineauville,60,40,20
+Prescott,Ottawa,60,50,10
+Admaston/Bromley,Ottawa,60,40,20
+Pembroke,Ottawa,60,35,25
+Ottawa,Pembroke,55,45,10
+Thurso,Ottawa,55,40,15
+Bristol,Ottawa,55,45,10
+Shawville,Ottawa,55,35,20
+Gatineau,Toronto,55,40,10
+East Hawkesbury,Ottawa,55,30,20
+The Nation,Gatineau,55,30,25
+Russell,Gatineau,55,35,15
+Petawawa,Ottawa,55,40,20
+Ottawa,Dorval,50,50,0
+Ottawa,Mont-Tremblant,50,35,15
+Québec,Ottawa,50,25,25
+Denholm,Ottawa,50,25,25
+Low,Gatineau,50,10,40
+Ottawa,Merrickville-Wolford,50,15,35
+Gatineau,Sherbrooke,50,25,25
+Gatineau,Saint-André-Avellin,50,30,20
+Halifax,Ottawa,50,40,15
+Edmonton,Ottawa,50,30,15
+Ottawa,McNab/Braeside,45,25,25
+Gatineau,Clarence-Rockland,45,40,10
+Maniwaki,Gatineau,45,15,30
+Laval,Ottawa,45,45,0
+Belleville,Ottawa,45,20,25
+Lochaber,Gatineau,45,10,30
+Clarendon,Ottawa,45,20,20
+Gatineau,Pontiac,45,15,35
+Laval,Gatineau,45,40,0
+Lac-Sainte-Marie,Gatineau,45,30,10
+Burlington,Ottawa,45,15,35
+Notre-Dame-de-la-Salette,Ottawa,45,30,15
+Hamilton,Ottawa,45,15,25
+Alfred and Plantagenet,Gatineau,45,20,25
+London,Ottawa,45,30,15
+Mansfield-et-Pontefract,Gatineau,45,40,0
+Calgary,Ottawa,45,20,30
+Ottawa,Québec,40,35,0
+Ottawa,Chelsea,40,25,10
+Ottawa,Edmonton,40,15,25
+Ottawa,La Pêche,40,20,20
+Gatineau,Russell,40,35,0
+Ottawa,Iqaluit,40,30,10
+Québec,Gatineau,40,10,25
+Mayo,Ottawa,40,25,15
+Gatineau,Campbell's Bay,40,30,10
+Ottawa,Prescott,40,30,10
+Whitby,Ottawa,40,15,25
+Vaughan,Ottawa,40,35,10
+Bowman,Gatineau,40,25,15
+Ottawa,Hamilton,40,20,25
+Ottawa,Thunder Bay,35,30,10
+Ottawa,Calgary,35,20,15
+Montpellier,Gatineau,35,35,0
+Montebello,Gatineau,35,25,15
+Ottawa,North Stormont,35,30,10
+Gatineau,Laval,35,20,10
+Ottawa,Rideau Lakes,35,15,20
+Ottawa,Cobourg,35,35,0
+Barrie,Ottawa,35,15,20
+Gracefield,Ottawa,35,15,15
+Vancouver,Ottawa,35,20,15
+Gatineau,North Grenville,30,20,10
+Bristol,Gatineau,30,20,10
+Trois-Rivières,Gatineau,30,10,25
+South Frontenac,Ottawa,30,20,10
+North Frontenac,Ottawa,30,25,10
+Ottawa,Alfred and Plantagenet,30,15,15
+Gatineau,Longueuil,30,20,10
+Ottawa,Elizabethtown-Kitley,30,10,10
+Denholm,Gatineau,30,15,20
+Ajax,Ottawa,30,10,25
+Gatineau,Trois-Rivières,30,20,10
+Guelph,Ottawa,30,15,15
+Oakville,Ottawa,30,15,10
+Kazabazua,Ottawa,30,20,10
+Waterloo,Ottawa,30,0,25
+Greater Sudbury,Ottawa,30,10,20
+Ottawa,Brampton,30,20,10
+Saskatoon,Ottawa,30,10,30
+Ottawa,Waterloo,25,25,0
+Ottawa,Greater Madawaska,25,20,0
+Ottawa,North Bay,25,20,10
+Ottawa,Cantley,25,10,10
+Ottawa,Wood Buffalo,25,25,0
+Gatineau,Plaisance,25,15,10
+Front of Yonge,Ottawa,25,10,10
+Leeds and the Thousand Islands,Ottawa,25,10,15
+Athens,Ottawa,25,20,10
+Gatineau,Kingston,25,20,10
+Ottawa,Champlain,25,20,0
+Quinte West,Ottawa,25,15,0
+Peterborough,Ottawa,25,10,20
+Selwyn,Ottawa,25,15,0
+Lochaber-Partie-Ouest,Ottawa,25,10,20
+North Dundas,Gatineau,25,10,10
+Lac-Simon,Gatineau,25,15,10
+Gatineau,Val-d'Or,25,15,10
+Kitchener,Ottawa,25,15,10
+Lac-Sainte-Marie,Ottawa,25,15,10
+Essa,Ottawa,25,10,20
+North Algona Wilberforce,Ottawa,25,15,10
+Laurentian Valley,Ottawa,25,25,0
+North Bay,Ottawa,25,10,20
+Ottawa,Caledon,25,0,15
+Gatineau,Maniwaki,25,0,25
+Ottawa,Burlington,25,15,10
+Mansfield-et-Pontefract,Ottawa,25,15,15
+Ottawa,London,20,10,10
+Ottawa,Timmins,20,0,15
+Ottawa,Val-des-Monts,20,0,15
+Ottawa,Saguenay,20,15,0
+Ottawa,Rankin Inlet,20,10,10
+Maniwaki,Ottawa,20,10,10
+Longueuil,Ottawa,20,0,15
+Saint-Jean-sur-Richelieu,Ottawa,20,10,10
+Beaconsfield,Ottawa,20,15,10
+Mississippi Mills,Gatineau,20,20,0
+Gatineau,Lochaber-Partie-Ouest,20,20,0
+Montpellier,Ottawa,20,15,0
+Kawartha Lakes,Ottawa,20,20,0
+Clarington,Ottawa,20,0,15
+Campbell's Bay,Ottawa,20,10,10
+Low,Ottawa,20,10,10
+Richmond Hill,Ottawa,20,0,20
+Gatineau,Rouyn-Noranda,20,20,0
+Ottawa,Central Frontenac,20,15,0
+Kazabazua,Gatineau,20,10,0
+L'Île-du-Grand-Calumet,Gatineau,20,15,0
+Gatineau,Eeyou Istchee Baie-James,20,15,0
+L'Île-du-Grand-Calumet,Ottawa,20,20,0
+Chatham-Kent,Ottawa,20,10,10
+Windsor,Ottawa,20,15,0
+Ottawa,Peterborough,20,10,10
+Gatineau,Rivière-Koksoak,20,20,0
+Ottawa,Oshawa,20,0,15
+Innisfil,Ottawa,20,10,0
+Ottawa,Markham,20,15,10
+Chénéville,Gatineau,20,10,15
+Casselman,Gatineau,20,15,10
+Saint-André-Avellin,Ottawa,20,0,10
+Fort-Coulonge,Gatineau,20,15,0
+Ottawa,Guelph,20,10,15
+Ottawa,Oakville,20,0,15
+Cayamant,Gatineau,20,10,10
+Surrey,Ottawa,20,10,10
+Ottawa,Oromocto,20,20,0
+Blue Sea,Gatineau,15,15,0
+Ottawa,Fredericton,15,0,10
+Ottawa,Essa,15,15,0
+Ottawa,"Brudenell, Lyndoch and Raglan",15,15,0
+Ottawa,Whitewater Region,15,15,0
+Ottawa,Deep River,15,15,0
+Ottawa,Saint-Jean-sur-Richelieu,15,15,0
+Bouchette,Gatineau,15,0,10
+Saint-Lazare,Ottawa,15,0,15
+Ottawa,Greater Sudbury / Grand Sudbury,15,10,0
+Ottawa,Kenora,15,0,15
+Ottawa,Winnipeg,15,15,0
+Pointe-Claire,Ottawa,15,10,0
+Ottawa,Saskatoon,15,0,15
+Fredericton,Ottawa,15,0,10
+Rouyn-Noranda,Ottawa,15,0,10
+Bouchette,Ottawa,15,0,0
+Gatineau,Casselman,15,0,15
+Ottawa,Vancouver,15,10,0
+St. John's,Ottawa,15,10,0
+Ottawa,Kelowna,15,15,0
+Ottawa,"Qikiqtaaluk, Unorganized",15,15,0
+Ottawa,Bristol,15,0,0
+Ottawa,Rouyn-Noranda,15,10,0
+Sept-Îles,Gatineau,15,0,0
+Gatineau,Boucherville,15,15,0
+Gatineau,Mont-Laurier,15,15,0
+Montebello,Ottawa,15,10,10
+Gatineau,Mississippi Mills,15,0,15
+Ottawa,South Stormont,15,0,15
+Brownsburg-Chatham,Gatineau,15,10,0
+Bowman,Ottawa,15,0,10
+Repentigny,Ottawa,15,10,0
+Loyalist,Ottawa,15,0,10
+Ottawa,North Glengarry,15,0,15
+Notre-Dame-du-Laus,Ottawa,15,10,0
+Châteauguay,Gatineau,15,10,10
+Terrebonne,Ottawa,15,15,0
+Greater Napanee,Ottawa,15,0,0
+Gatineau,Mansfield-et-Pontefract,15,10,0
+Clarendon,Gatineau,15,10,0
+Marmora and Lake,Ottawa,15,10,0
+Prince Edward County,Ottawa,15,0,0
+Cobourg,Ottawa,15,0,10
+Gatineau,Témiscaming,15,10,10
+Portage-du-Fort,Ottawa,15,10,0
+Dollard-Des Ormeaux,Ottawa,15,15,0
+Ottawa,Leeds and the Thousand Islands,15,0,0
+Gatineau,Mont-Tremblant,15,0,0
+Notre-Dame-de-la-Paix,Gatineau,15,0,10
+Campbell's Bay,Gatineau,15,15,0
+Uxbridge,Ottawa,15,0,15
+Ottawa,Montague,15,10,0
+Gatineau,Dorval,15,15,0
+Ottawa,Drummond/North Elmsley,15,10,0
+Ottawa,Tay Valley,15,0,0
+Gatineau,Pembroke,15,10,0
+North Stormont,Gatineau,15,15,10
+Newmarket,Ottawa,15,0,15
+Rosemère,Ottawa,15,10,0
+Ottawa,Lanark Highlands,15,15,0
+Toronto,Gatineau,15,0,10
+East Hawkesbury,Gatineau,15,0,15
+Ottawa,Greater Napanee,15,0,10
+Ottawa,Belleville,15,15,0
+Gatineau,Lachute,15,10,0
+Milton,Ottawa,15,10,0
+Ottawa,Prince Edward County,15,10,0
+Gatineau,Chisasibi,15,10,0
+Paradise,Ottawa,15,15,0
+Saint-Sixte,Ottawa,15,10,0
+Arnprior,Gatineau,15,15,0
+Ottawa,Vaughan,15,10,10
+Gatineau,Saint-Eustache,15,10,0
+Ottawa,Richmond Hill,15,0,10
+Gatineau,Brownsburg-Chatham,15,15,0
+Otter Lake,Ottawa,15,10,0
+Kirkland Lake,Ottawa,15,0,15
+Winnipeg,Ottawa,15,0,10
+Regina,Ottawa,15,10,0
+Fort-Coulonge,Ottawa,15,0,10
+Ottawa,St. John's,15,0,20
+Rocky View County,Ottawa,15,0,15
+Ottawa,Antigonish,15,0,10
+Caraquet,Ottawa,15,0,0
+Ottawa,Niagara-on-the-Lake,15,15,0
+Ottawa,St. Catharines,15,10,10
+Ottawa,Grimsby,15,0,15
+Logy Bay-Middle Cove-Outer Cove,Ottawa,10,10,0
+Ottawa,Saint-Gabriel-de-Valcartier,10,10,0
+Ottawa,Woodstock,10,10,0
+Ottawa,Windsor,10,10,0
+Lorrainville,Gatineau,10,0,0
+Ottawa,Innisfil,10,10,0
+Gatineau,The Nation / La Nation,10,10,0
+Ottawa,Barrie,10,0,0
+Ottawa,Orillia,10,10,0
+Ottawa,Minden Hills,10,0,0
+Saint-Colomban,Ottawa,10,10,0
+Gatineau,Grand-Remous,10,0,0
+Blue Sea,Ottawa,10,10,0
+Ottawa,Victoriaville,10,0,0
+Ottawa,Madawaska Valley,10,10,0
+Ottawa,Horton,10,0,0
+Gatineau,Lavaltrie,10,10,0
+Ottawa,Sherbrooke,10,0,10
+Gatineau,La Macaza,10,10,0
+Ottawa,Laurentian Valley,10,0,0
+Gatineau,Saint-Jean-sur-Richelieu,10,10,0
+Ottawa,Laval,10,0,10
+Mont-Royal,Ottawa,10,10,0
+Ottawa,Pointe-Claire,10,0,0
+Ottawa,Kirkland Lake,10,10,0
+Rouyn-Noranda,Gatineau,10,0,10
+Ottawa,"Algoma, Unorganized, North Part",10,10,0
+Gatineau,Winnipeg,10,0,10
+Ottawa,"Thunder Bay, Unorganized",10,10,0
+Ottawa,Boisbriand,10,0,0
+Ottawa,Sioux Lookout,10,0,0
+Ottawa,Red Lake,10,10,0
+Ottawa,Rivière-Rouge,10,0,0
+Ottawa,Regina,10,0,0
+Gatineau,Saint-Georges,10,10,0
+Gatineau,Red Deer,10,0,0
+Ottawa,Pontiac,10,0,0
+Gatineau,Bryson,10,10,0
+Ottawa,Radium Hot Springs,10,0,0
+Ottawa,Metro Vancouver A,10,0,10
+Ottawa,Lac-Sainte-Marie,10,0,0
+Ottawa,Burnaby,10,0,0
+Ottawa,Esquimalt,10,0,0
+Ottawa,Maniwaki,10,0,0
+Ottawa,Burns Lake,10,0,0
+Ottawa,Whitehorse,10,10,0
+Ottawa,Inuvik,10,0,0
+Ottawa,Yellowknife,10,0,0
+Ottawa,"Region 6, Unorganized",10,10,0
+Boucherville,Ottawa,10,0,0
+Saint-Marc-de-Figuery,Gatineau,10,0,0
+Ottawa,Sept-Îles,10,0,10
+Ottawa,"Kivalliq, Unorganized",10,10,0
+Saint-Jérôme,Gatineau,10,10,0
+Ottawa,Mistissini,10,0,0
+Ottawa,Waskaganish,10,10,0
+Ripon,Ottawa,10,10,0
+Chisasibi,Gatineau,10,10,0
+Aumond,Gatineau,10,10,0
+Val-des-Bois,Ottawa,10,0,0
+Gananoque,Ottawa,10,10,0
+Plaisance,Ottawa,10,0,10
+Gatineau,Vancouver,10,0,10
+Ottawa,South Glengarry,10,0,10
+North Grenville,Gatineau,10,0,0
+South Stormont,Gatineau,10,10,0
+Saint-Jérôme,Ottawa,10,0,10
+Lachute,Gatineau,10,10,0
+Drummond/North Elmsley,Gatineau,10,10,0
+Gatineau,Saint-Jérôme,10,0,0
+Saint-Eustache,Gatineau,10,0,0
+Gatineau,Iqaluit,10,10,0
+Bécancour,Gatineau,10,0,10
+Mont-Tremblant,Gatineau,10,10,0
+Cornwall,Gatineau,10,0,0
+Sherbrooke,Gatineau,10,0,0
+Grenville-sur-la-Rouge,Gatineau,10,0,10
+Shawville,Gatineau,10,0,10
+Saint-Donat,Ottawa,10,10,0
+Saint-Constant,Ottawa,10,10,0
+South Dundas,Gatineau,10,10,0
+Gatineau,Ripon,10,10,0
+Stone Mills,Ottawa,10,10,0
+Addington Highlands,Ottawa,10,10,0
+Mercier,Ottawa,10,10,0
+Gatineau,Waltham,10,0,0
+Centre Hastings,Ottawa,10,0,0
+Tweed,Ottawa,10,10,0
+Mont-Tremblant,Ottawa,10,10,0
+Ottawa,Augusta,10,10,0
+Gatineau,Oakville,10,0,0
+Otonabee-South Monaghan,Ottawa,10,0,0
+Cavan Monaghan,Ottawa,10,0,0
+Gatineau,Notre-Dame-du-Nord,10,10,0
+Bryson,Ottawa,10,10,0
+Ormstown,Ottawa,10,0,10
+Ottawa,Gananoque,10,0,10
+Gatineau,Essa,10,10,0
+Gatineau,Low,10,10,0
+Blainville,Ottawa,10,0,10
+Scugog,Ottawa,10,0,10
+Lévis,Gatineau,10,0,0
+Westmount,Ottawa,10,10,0
+Gatineau,Salaberry-de-Valleyfield,10,0,0
+Mont-Laurier,Gatineau,10,0,10
+Mulgrave-et-Derry,Ottawa,10,0,10
+Ottawa,Quinte West,10,10,0
+Sainte-Agathe-des-Monts,Gatineau,10,0,0
+Ottawa,Tweed,10,0,10
+Gatineau,Saint-Hyacinthe,10,0,10
+Gatineau,Val-des-Bois,10,0,0
+Guelph/Eramosa,Ottawa,10,0,10
+Hawkesbury,Gatineau,10,0,0
+Gatineau,Malartic,10,0,0
+Gatineau,Sept-Îles,10,10,0
+Halton Hills,Ottawa,10,0,0
+Gatineau,Rimouski,10,0,10
+Welland,Ottawa,10,10,0
+Grimsby,Ottawa,10,0,10
+Champlain,Gatineau,10,0,0
+Litchfield,Ottawa,10,10,0
+Woolwich,Ottawa,10,0,0
+Woodstock,Ottawa,10,10,0
+Southwold,Ottawa,10,0,10
+Saint-Aimé-du-Lac-des-Îles,Gatineau,10,10,0
+Kingsville,Ottawa,10,10,0
+Victoriaville,Gatineau,10,0,10
+Sarnia,Ottawa,10,10,0
+Montmagny,Gatineau,10,10,0
+Southgate,Ottawa,10,0,0
+New Tecumseth,Ottawa,10,0,0
+Bradford West Gwillimbury,Ottawa,10,0,10
+Ottawa,Clarington,10,10,0
+Thorne,Gatineau,10,0,0
+Cape Breton,Ottawa,10,10,0
+Orillia,Ottawa,10,0,10
+West Hants,Ottawa,10,0,0
+Sherbrooke,Ottawa,10,0,0
+Vaudreuil-Dorion,Ottawa,10,0,0
+"Brudenell, Lyndoch and Raglan",Ottawa,10,0,0
+Ottawa,Newmarket,10,0,0
+Gatineau,Montebello,10,10,0
+Gatineau,Petawawa,10,10,0
+Gatineau,Gracefield,10,10,0
+Ottawa,East Gwillimbury,10,10,0
+Gatineau,Sainte-Thérèse-de-la-Gatineau,10,0,0
+Alleyn-et-Cawood,Ottawa,10,10,0
+Mirabel,Ottawa,10,10,0
+Gatineau,Notre-Dame-de-la-Salette,10,0,0
+Laurentian Hills,Ottawa,10,0,10
+Gatineau,Messines,10,0,0
+West Nipissing,Ottawa,10,10,0
+Nipissing 10,Ottawa,10,10,0
+Gatineau,Mirabel,10,10,0
+Gatineau,Notre-Dame-du-Laus,10,0,0
+Timmins,Ottawa,10,0,0
+Sault Ste. Marie,Ottawa,10,0,0
+Chambly,Ottawa,10,0,10
+Estevan,Ottawa,10,0,0
+Ottawa,Wolfville,10,0,0
+Gatineau,North Dundas,10,10,0
+Foothills County,Ottawa,10,10,0
+L'Isle-aux-Allumettes,Ottawa,10,10,0
+Calgary,Gatineau,10,0,0
+Gatineau,Hawkesbury,10,0,0
+Gatineau,Laurentian Hills,10,10,0
+Canmore,Ottawa,10,0,0
+Ottawa,Norfolk County,10,0,0
+Burnaby,Ottawa,10,10,0
+North Vancouver,Ottawa,10,10,0
+Kelowna,Ottawa,10,0,0
