@@ -14,7 +14,7 @@ library(ggplot2)        # Visualization
 Using the csv file created and exported by SQL, I will be able to visualize the top 10 commuters to Ottawa or Gatineau (excluding Ottawa and Gatineau themselves)
 
 ```{r excel}
-top_ten<-read_csv("C:/Users/tdthe/Downloads/shares_202612152132.csv")
+top_ten<-read_csv("C:/Users/tdthe/data/shares_202612152132.csv")
 ```
 
 
